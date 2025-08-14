@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+header {
+    padding: 10px;
+    background-color: black;
+}
+nav {
+    color: #f1f1f1;
+    padding: 8px 16px;
+    border-radius: 16px;
+}
+
+header nav > a {
+    display: inline-block;
+    vertical-align: bottom;
+    background-color: white;
+}
+header nav > a img {
+    width: 32px;
+    height: auto;
+}
+
+header nav > span {
+    display: inline-block;
+    /* border: 1px solid red; */
+    /* Parent width - logo width -menu <ul> width - <span> border - whitespace  */
+    width: calc(100% - 45px - 300px - 2px - 8px);
+}
+
+
+/* nav menu <ul> */
+header nav ul {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+header nav ul li:last-child {
+    margin-right: 0;
+}
+
+/* nav links */
+
+.navlink:link, .navlink:visited{
+    color: white;
+}
+
+.navlink[href="#"]{
+    color: aquamarine;
+}
+
+.navlink:hover {
+    color: orange;
+}
+
+.navlink:active {
+    color: limegreen;
+}
